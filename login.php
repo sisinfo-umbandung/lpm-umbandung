@@ -4,7 +4,7 @@ require_once __DIR__ . '/auth.php';
 
 // Redirect if already logged in
 if (isLoggedIn()) {
-    header('Location: /dashboard.php');
+    header('Location: /lpm-umbandung/dashboard.php');
     exit;
 }
 
@@ -18,7 +18,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if (empty($username) || empty($password)) {
         $error = 'Username dan password wajib diisi';
     } elseif (login($username, $password)) {
-        header('Location: /dashboard.php');
+        header('Location: /lpm-umbandung/dashboard.php');
         exit;
     } else {
         $error = 'Username atau password salah';
@@ -68,7 +68,7 @@ $siteTitle = getSetting('site_title', 'LPM UMB Bandung');
                         
                         <form method="POST" novalidate>
                             <div class="mb-3">
-                                <label for="username" class="form-label fw-semibold">Username</label>
+                                <label for="username" class="form-label fw-semibold">Username / Email</label>
                                 <div class="input-group">
                                     <span class="input-group-text"><i class="bi bi-person"></i></span>
                                     <input type="text" class="form-control" id="username" name="username" 
@@ -99,7 +99,9 @@ $siteTitle = getSetting('site_title', 'LPM UMB Bandung');
                         
                         <hr class="my-4">
                         <div class="text-center text-muted small">
-                            <p class="mb-1"><strong>Default Login:</strong></p>
+                            <p class="mb-1"><strong>Default Login (HRMS):</strong></p>
+                            <p class="mb-0">Username: <code>lpm@umbandung.ac.id</code> | Password: <code>lpmumb</code></p>
+                            <p class="mb-1 mt-2"><strong>Local Fallback:</strong></p>
                             <p class="mb-0">Username: <code>admin</code> | Password: <code>admin123</code></p>
                         </div>
                     </div>

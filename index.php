@@ -704,6 +704,11 @@ try {
           <span class="t"><b>Formulir &amp; instrumen mutu</b><span>ZIP · 0,9 MB · Diperbarui</span></span>
           <span class="dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v11M8 11l4 4 4-4"/><path d="M5 19h14"/></svg></span>
         </a>
+        <a class="doc" href="#">
+          <span class="doc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg></span>
+          <span class="t"><b>SOP-SOP Kampus</b><span>ZIP · 0,9 MB · Diperbarui</span></span>
+          <span class="dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v11M8 11l4 4 4-4"/><path d="M5 19h14"/></svg></span>
+        </a>
       </div>
       <aside class="callout">
         <p class="q">“Penjaminan mutu bukan tujuan akhir, melainkan cara kami menjaga kepercayaan yang Anda berikan.”</p>
